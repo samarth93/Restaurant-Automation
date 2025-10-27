@@ -36,7 +36,6 @@ cd backend
 # db.users.insertOne({
 #   email: "admin@restaurant.com",
 #   role: "ADMIN",
-#   passwordHash: "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
 #   createdAt: new Date()
 # });
 
@@ -65,8 +64,6 @@ Frontend will run on: **http://localhost:3000**
 
 1. Navigate to http://localhost:3000
 2. Login with:
-   - **Email**: admin@restaurant.com
-   - **Password**: admin123
 3. Create a workspace and owner account
 4. Logout and login as owner to manage menu
 5. Access public menu via: http://localhost:3000/menu/{workspaceId}
